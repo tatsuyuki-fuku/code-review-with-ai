@@ -32,10 +32,6 @@ demo/
 │   ├── Calculator.java     # メインクラス
 │   ├── InputValidator.java # 入力検証クラス
 │   └── CalculationService.java # 計算サービスクラス
-├── modified/               # 修正版Javaファイル（課題用）
-│   ├── Calculator.java     # 修正版メインクラス
-│   ├── InputValidator.java # 修正版入力検証クラス
-│   └── CalculationService.java # 修正版計算サービスクラス
 ├── docs/                   # ドキュメント
 │   ├── ISSUE.md            # 改善課題
 │   └── launch.json         # 実行設定ファイル 
